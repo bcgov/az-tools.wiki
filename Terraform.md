@@ -8,3 +8,8 @@
 
 - started with the bcgov [azure-ls-samples](https://github.com/bcgov/azure-lz-samples/tree/main/tools/bastion)
 - modify for our environment and use of Developer SKU - see [commit](https://github.com/bcgov/az-tools/commit/5df96099905618938d30d963e1ef77f68d765744)
+- A new Resource Group, Storage Account (and Container) `aif1` needed to be set up manually via the Azure Portal.
+- Resource ID for Resource Group `aif1` needed to be imported into terraform:
+```sh
+$ terraform import "azurerm_resource_group.bastion_rg" "/subscriptions/32abe758-215c-4136-95fa-5f1f3963eee6/resourceGroups/aif1"
+```
